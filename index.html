@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김바이브의 링크</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 24px 16px;
+      color: #222;
+      background: white;
+    }
+    body.dark {
+      background: #111;
+      color: white;
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .btn {
+      display: block;
+      max-width: 320px;
+      margin: 10px auto;
+      padding: 14px;
+      border-radius: 12px;
+      background: #f1f1f1;
+      color: #222;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <img src="photo.jpg" alt="김바이브 프로필 사진">
+  <h1>김바이브</h1>
+  <p>매일 하나씩 만드는 사람</p>
+  <button id="dark">🌙 다크 모드</button>
+
+  <div id="links">
+    <a class="btn" href="https://instagram.com/">인스타그램</a>
+    <a class="btn" href="https://blog.naver.com/">블로그</a>
+    <a class="btn" href="mailto:me@example.com">이메일</a>
+  </div>
+
+  <button id="cheer">응원하기</button>
+  <p id="msg"></p>
+
+  <script>
+    document.getElementById("dark").addEventListener("click", function () {
+      document.body.classList.toggle("dark");
+    });
+
+    document.getElementById("cheer-btn").addEventListener("click", function () {
+      document.getElementById("msg").textContent = "응원 고마워요!";
+    });
+  </script>
+</body>
+</html>
